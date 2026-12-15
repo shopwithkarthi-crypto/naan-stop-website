@@ -50,7 +50,7 @@ export default function Contact() {
             <div className="arch aspect-[4/5]">
               <Img
                 name="masala-dosa-thali"
-                photo="naan-basket"
+                photo="naan-platter"
                 sizes="24rem"
                 className="h-full w-full object-cover"
               />

@@ -20,7 +20,7 @@ const CATEGORY_PHOTO = {
   'vegetarian-curries': 'paneer-handi',
   'non-vegetarian-curries': 'chicken-curry',
   'curry-styles': 'curry-cream',
-  'naan-roti': 'naan-basket',
+  'naan-roti': 'naan-platter',
   desserts: 'gulab-jamun',
 };
 

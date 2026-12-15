@@ -79,12 +79,6 @@ const RAW = {
     'Benoît Prieur',
     'CC0',
   ),
-  'naan-basket': p(
-    'Tandoor-baked naan stacked in a steel basket',
-    'Naan baked in Tandoor.jpg',
-    'Ravi Dwivedi',
-    'CC BY-SA 4.0',
-  ),
   'spice-dabba': p(
     'A masala dabba of chili, turmeric, mustard seed and ground spices',
     'Spices in an Indian kitchen.JPG',
@@ -194,6 +188,13 @@ const RAW = {
     'Shukanto Das',
     'CC BY-SA 4.0',
   ),
+  'naan-platter': px(
+    'Charred tandoori naan and garlic naan in a wooden serving bowl, with curries on the table',
+    'Delicious Indian Garlic Naan with Curry',
+    'Prateek Lall',
+    'delicious-indian-garlic-naan-with-curry',
+    38579059,
+  ),
   // "Every Naan Has a Story" steps (home page chapter 03)
   'tandoor-puff': px(
     'Dough puffing and blistering on the hot clay wall of a tandoor above flames and glowing charcoal',
@@ -216,6 +217,14 @@ const RAW = {
     'Alberta Studios',
     'a-plate-of-a-cheese-garlic-naan',
     10337726,
+  ),
+  // Our Story, chapter "The tandoor"
+  'tandoor-glow': px(
+    'Golden flatbreads baking on the clay walls of a tandoor, lit by the glowing coals below',
+    'Traditional Tandoori Bread Baking in Clay Oven',
+    'Tahir Xəlfəquliyev',
+    'traditional-tandoori-bread-baking-in-clay-oven',
+    37223237,
   ),
 };
 

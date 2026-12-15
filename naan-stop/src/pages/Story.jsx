@@ -10,7 +10,7 @@ const CHAPTERS = [
   {
     title: 'The tandoor',
     image: 'tandoor-naan',
-    photo: 'tandoor-coals',
+    photo: 'tandoor-glow',
     body: 'The clay oven of North India gives us our name. Naan is pressed against its walls and baked in moments; chicken, paneer, lamb and shrimp go in on skewers and come out charred and smoky. Butter naan, garlic naan, tandoori chicken and the mix grill all start here.',
     dishes: ['Garlic Naan', 'Tandoori Chicken', 'Paneer Tikka Kebab', 'Lamb Seekh Kebab'],
   },
@@ -50,7 +50,7 @@ export default function Story() {
       <PageHeader
         kicker="Our story"
         title={['A journey of', 'Indian flavors']}
-        lede="Naan Stop brings the many kitchens of India to one table in Portland: tandoor, Andhra spice, South Indian tiffin, slow curries and Indo-Chinese favorites, all freshly made."
+        lede="Naan Stop brings the many kitchens of India to one table in Tyler, Texas: tandoor, Andhra spice, South Indian tiffin, slow curries and Indo-Chinese favorites, all freshly made."
         media={
           <div className="arch-outline mx-auto max-w-sm">
             <div className="arch aspect-[4/5]">

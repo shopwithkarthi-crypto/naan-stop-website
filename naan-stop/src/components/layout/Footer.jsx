@@ -15,12 +15,12 @@ export default function Footer() {
       <div className="mx-auto grid max-w-[88rem] gap-12 px-5 sm:px-8 lg:grid-cols-[1.2fr_1fr_1fr]">
         <div className="max-w-sm">
           <img
-            src={LOGO.emblem}
+            src={LOGO.emblemRound}
             alt="Naan Stop – Indian Cuisine emblem"
-            width="132"
-            height="164"
+            width="640"
+            height="640"
             loading="lazy"
-            className="h-36 w-auto rounded-t-full"
+            className="-ml-2 block size-40 drop-shadow-[0_10px_24px_rgba(0,0,0,0.35)] sm:size-44"
           />
           <p className="mt-6 font-display text-2xl italic text-gold-soft">{r.tagline}</p>
           <p className="mt-1 text-cream/75">{r.secondaryTagline}</p>

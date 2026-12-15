@@ -57,7 +57,6 @@ Under CC BY-SA, our modified versions (crops) are shared under the same licence.
 | `naan-pull`        | [Naan Flatbread inside Tandoor 03.jpg](https://commons.wikimedia.org/wiki/File:Naan_Flatbread_inside_Tandoor_03.jpg)                                                                                                 | Ravi Dwivedi       | CC BY-SA 4.0 |
 | `naan-onion`       | [Nan, Noon, Paan, Faan- kolkata.jpg](https://commons.wikimedia.org/wiki/File:Nan%2C_Noon%2C_Paan%2C_Faan-_kolkata.jpg)                                                                                               | Tapas Kumar Halder | CC BY-SA 4.0 |
 | `naan-herb`        | [Restaurant Rajasthan (Paris) - Garlic Naan (2).jpg](<https://commons.wikimedia.org/wiki/File:Restaurant_Rajasthan_(Paris)_-_Garlic_Naan_(2).jpg>)                                                                   | Benoît Prieur      | CC0          |
-| `naan-basket`      | [Naan baked in Tandoor.jpg](https://commons.wikimedia.org/wiki/File:Naan_baked_in_Tandoor.jpg)                                                                                                                       | Ravi Dwivedi       | CC BY-SA 4.0 |
 | `spice-dabba`      | [Spices in an Indian kitchen.JPG](https://commons.wikimedia.org/wiki/File:Spices_in_an_Indian_kitchen.JPG)                                                                                                           | Dharmadhyaksha     | CC BY-SA 3.0 |
 | `spice-tins`       | [Indian Spices (49696133942).jpg](<https://commons.wikimedia.org/wiki/File:Indian_Spices_(49696133942).jpg>)                                                                                                         | Ajay Suresh        | CC BY 2.0    |
 | `spice-market`     | [Indian spices for sale at the Anjuna flea-market, Anjuna Beach, Goa.jpg](https://commons.wikimedia.org/wiki/File:Indian_spices_for_sale_at_the_Anjuna_flea-market%2C_Anjuna_Beach%2C_Goa.jpg)                       | sara marlowe       | CC BY 2.0    |
@@ -78,15 +77,18 @@ Under CC BY-SA, our modified versions (crops) are shared under the same licence.
 | `dal-tadka`        | [Dal Tadka-Delhi.jpg](https://commons.wikimedia.org/wiki/File:Dal_Tadka-Delhi.jpg)                                                                                                                                   | AugustineKajur     | CC BY-SA 4.0 |
 | `chicken-curry`    | [Chicken Gravy "Jhol".jpg](https://commons.wikimedia.org/wiki/File:Chicken_Gravy_%22Jhol%22.jpg)                                                                                                                     | Shukanto Das       | CC BY-SA 4.0 |
 
-The three steps of **Every Naan Has a Story** (home page chapter 03) use photos from Pexels, chosen for
-their clean backgrounds. The Pexels License allows commercial use without attribution; they are credited on
+Five photos come from Pexels, chosen for their clean backgrounds and light: the three steps of **Every Naan Has a
+Story** (home page chapter 03), `naan-platter` (home page chapter 02, the contact page header and the naan
+& roti row of the menu list) and `tandoor-glow` (Our Story, "The tandoor"). The Pexels License allows commercial use without attribution; they are credited on
 `/photo-credits` anyway. Originals are 2964–6067 px wide.
 
-| Key                 | Source (Pexels)                                                                                                                                       | Author          | Licence        |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- | -------------- |
-| `tandoor-puff`      | [Traditional Tandoor Oven with Baking Bread](https://www.pexels.com/photo/traditional-tandoor-oven-with-baking-bread-33556462/) (#33556462), mirrored | Pexels User     | Pexels License |
-| `bread-basket`      | [Assorted Indian Breads in a Wicker Basket](https://www.pexels.com/photo/assorted-indian-breads-in-a-wicker-basket-28674556/) (#28674556)             | Kunal Lakhotia  | Pexels License |
-| `garlic-naan-plate` | [A Plate of a Cheese Garlic Naan](https://www.pexels.com/photo/a-plate-of-a-cheese-garlic-naan-10337726/) (#10337726)                                 | Alberta Studios | Pexels License |
+| Key                 | Source (Pexels)                                                                                                                                       | Author             | Licence        |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ | -------------- |
+| `naan-platter`      | [Delicious Indian Garlic Naan with Curry](https://www.pexels.com/photo/delicious-indian-garlic-naan-with-curry-38579059/) (#38579059)                 | Prateek Lall       | Pexels License |
+| `tandoor-puff`      | [Traditional Tandoor Oven with Baking Bread](https://www.pexels.com/photo/traditional-tandoor-oven-with-baking-bread-33556462/) (#33556462), mirrored | Pexels User        | Pexels License |
+| `bread-basket`      | [Assorted Indian Breads in a Wicker Basket](https://www.pexels.com/photo/assorted-indian-breads-in-a-wicker-basket-28674556/) (#28674556)             | Kunal Lakhotia     | Pexels License |
+| `garlic-naan-plate` | [A Plate of a Cheese Garlic Naan](https://www.pexels.com/photo/a-plate-of-a-cheese-garlic-naan-10337726/) (#10337726)                                 | Alberta Studios    | Pexels License |
+| `tandoor-glow`      | [Traditional Tandoori Bread Baking in Clay Oven](https://www.pexels.com/photo/traditional-tandoori-bread-baking-in-clay-oven-37223237/) (#37223237)   | Tahir Xəlfəquliyev | Pexels License |
 
 Original files are kept in `assets-src/photos/` (not committed). The registry with alt text and credits is
 `src/data/photos.js`.
@@ -97,6 +99,7 @@ Original files are kept in `assets-src/photos/` (not committed). The registry wi
 | ------------------------------------------------------------ | --------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `public/assets/logos/naan-stop-logo*.{png,webp}`             | Mascot lock-up cropped from the original photo menu cover | Artwork not modified. The crop includes a sliver of the menu frame, hidden by the arch badge in the UI. **Replace with the master logo file (transparent PNG/SVG) when available.** |
 | `public/assets/logos/naan-stop-emblem.webp`                  | Round emblem from the finalized front cover               | Low resolution (500 px); replace with the master file.                                                                                                                              |
+| `public/assets/logos/naan-stop-emblem-round.webp`            | Same emblem cut out on transparency, centred (footer)     | Cut from the 1103 px cover by `scripts/emblem-cutout.mjs`; regenerate from the master file when available.                                                                          |
 | `public/favicon.png`, `apple-touch-icon.png`, `icon-512.png` | Square crop of the mascot                                 |                                                                                                                                                                                     |
 | `public/assets/og-image.jpg`                                 | Top of the original photo menu cover                      | Social sharing image                                                                                                                                                                |
 

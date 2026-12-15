@@ -15,6 +15,7 @@ import sharp from 'sharp';
 import { PDFDocument } from 'pdf-lib';
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { cutEmblem } from './emblem-cutout.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const SRC_FINAL = path.join(root, 'assets-src/menu-final');
@@ -113,6 +114,8 @@ async function logos() {
     height: 620,
   });
   await emblem.clone().webp({ quality: 90 }).toFile(path.join(dir, 'naan-stop-emblem.webp'));
+  // The same emblem cut out on transparency, centred in a square (footer).
+  await cutEmblem(path.join(SRC_FINAL, '00_Front_Cover.png'), path.join(dir, 'naan-stop-emblem-round.webp'));
   // Favicons + social image (mascot crop on its own cream background).
   const mascot = sharp(path.join(SRC_ORIG, 'Page_1.png')).extract({
     left: 540,

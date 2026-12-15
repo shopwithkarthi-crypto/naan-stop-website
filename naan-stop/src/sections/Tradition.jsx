@@ -102,7 +102,7 @@ export default function Tradition() {
             data-float
             className="absolute -right-4 bottom-[-6%] hidden w-[38%] overflow-hidden rounded-t-full border-[6px] border-charcoal shadow-[0_30px_60px_-20px_rgba(0,0,0,.8)] sm:block lg:-right-14"
           >
-            <Photo name="naan-basket" sizes="18vw" className="aspect-[3/4] w-full" />
+            <Photo name="naan-platter" sizes="18vw" className="aspect-[3/4] w-full" />
           </div>
         </div>
 

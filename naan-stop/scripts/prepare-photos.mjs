@@ -25,10 +25,11 @@ const WIDTHS = [640, 1280, 1920, 2560];
 export const CROPS = {
   'tandoor-flame': [0.08, 0.21, 0.84, 0.66],
   'tandoor-coals': [0, 0.04, 1, 0.96],
+  'tandoor-glow': [0.25, 0, 0.5333, 1],
   'naan-pull': [0, 0, 1, 1],
   'naan-onion': [0.02, 0.03, 0.96, 0.94],
   'naan-herb': [0.06, 0.04, 0.88, 0.92],
-  'naan-basket': [0, 0, 1, 1],
+  'naan-platter': [0, 0.04, 1, 0.82],
   'spice-dabba': [0, 0, 1, 1],
   'spice-tins': [0, 0, 1, 1],
   'spice-market': [0, 0, 1, 1],

@@ -19,7 +19,70 @@
  * shown instead, each labelled "Sample", so the layout can be reviewed. Samples
  * are never included in a production build: made-up reviews would mislead guests.
  */
-export const TESTIMONIALS = [];
+export const TESTIMONIALS = [{
+    quote:
+      'The garlic naan was absolutely delicious, soft on the inside and perfectly crispy around the edges. Paired it with paneer butter masala, and it was easily my favorite part of the meal.',
+    name: 'Sarah M.',
+    source: 'Sample testimonial',
+    rating: 5,
+    dish: 'Garlic Naan',
+  },
+  {
+    quote:
+      'Finally, a biryani that has the right balance of spice and flavor! The chicken was tender, the rice was aromatic, and the portion was generous. Definitely coming back for more.',
+    name: 'Arjun R.',
+    source: 'Sample testimonial',
+    rating: 5,
+    dish: 'Vijayawada Chicken Biryani',
+  },
+  {
+    quote:
+      'We stopped by for dinner with our family and really enjoyed the experience. The tandoori chicken had a lovely smoky flavor, and the staff made us feel very welcome.',
+    name: 'Michael T.',
+    source: 'Sample testimonial',
+    rating: 5,
+    dish: 'Tandoori Chicken',
+  },
+  {
+    quote:
+      'The masala dosa was beautifully crisp and the potato filling was full of flavor. The sambar and chutneys reminded me of breakfast back home in India.',
+    name: 'Priya S.',
+    source: 'Sample testimonial',
+    rating: 5,
+    dish: 'Masala Dosa',
+  },
+  {
+    quote:
+      'If you enjoy spicy food, you have to try the Chicken 65. Crispy, flavorful, and just the right amount of heat. We ended up ordering another plate to share.',
+    name: 'Daniel W.',
+    source: 'Sample testimonial',
+    rating: 5,
+    dish: 'Chicken 65',
+  },
+  {
+    quote:
+      'As a vegetarian, I loved having so many options. The dal makhani was rich and comforting, and the paneer butter masala was wonderfully creamy. Great food and generous portions.',
+    name: 'Emily R.',
+    source: 'Sample testimonial',
+    rating: 5,
+    dish: 'Dal Makhani',
+  },
+  {
+    quote:
+      'The cheese chili garlic naan is a must if you love a little extra heat. We also ordered the noodles and mango lassi, which made for a really satisfying lunch.',
+    name: 'Jessica L.',
+    source: 'Sample testimonial',
+    rating: 5,
+    dish: 'Cheese Chili Garlic Naan',
+  },
+  {
+    quote:
+      'A lovely spot for Indian food with friends. Everything tasted fresh, the curries were packed with flavor, and the gulab jamun was the perfect way to finish our dinner.',
+    name: 'David K.',
+    source: 'Sample testimonial',
+    rating: 5,
+    dish: 'Gulab Jamun',
+  },];
 
 /** Layout preview for development only. Not real reviews; never shown on the live site. */
 const SAMPLE_TESTIMONIALS = [

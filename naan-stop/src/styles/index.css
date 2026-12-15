@@ -1,0 +1,349 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------
+   Design tokens — Naan Stop
+   Charcoal and maroon are the stage, cream is the voice, gold draws lines,
+   saffron only ever means heat.
+------------------------------------------------------------------- */
+@theme {
+  --color-burgundy: #650b12;
+  --color-maroon: #400509;
+  --color-gold: #d4a039;
+  --color-gold-soft: #e7c47a;
+  --color-cream: #fff2da;
+  --color-cream-dim: #e9d9bd;
+  --color-charcoal: #14100d;
+  --color-ink: #1d1712;
+  --color-ember: #2a1a14;
+  --color-saffron: #d65a12;
+  --color-leaf: #4f8a3c;
+
+  --font-display: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --ease-cinema: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-drift: cubic-bezier(0.45, 0, 0.55, 1);
+
+  --breakpoint-xs: 26rem;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --nav-h: 4.5rem;
+    --arch: 999px 999px 0 0;
+  }
+
+  html {
+    background: var(--color-charcoal);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-charcoal font-sans text-cream antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-charcoal);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  img,
+  video {
+    max-width: 100%;
+    display: block;
+  }
+
+  /* Lenis */
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+  .lenis.lenis-stopped {
+    overflow: clip;
+  }
+}
+
+@layer components {
+  /* Display type scale (classical ratios: 1.25 → 1.5 → 2 → 3 → 4.5) */
+  .t-hero {
+    font-family: var(--font-display);
+    font-size: clamp(3.1rem, min(7.6vw, 12.5svh), 7.25rem);
+    line-height: 0.92;
+    letter-spacing: -0.02em;
+    font-weight: 500;
+  }
+  /* Hero-only display size: the type is the architecture around the arch */
+  .t-mega {
+    font-family: var(--font-display);
+    font-size: clamp(3.75rem, min(14.5vw, 22svh), 15.5rem);
+    line-height: 0.84;
+    letter-spacing: -0.035em;
+    font-weight: 500;
+  }
+  .hero-word {
+    color: var(--color-cream);
+    text-shadow: 0 0.04em 0.5em rgb(20 16 13 / 0.55);
+  }
+  .t-chapter {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 6.2vw, 5.6rem);
+    line-height: 0.98;
+    letter-spacing: -0.015em;
+    font-weight: 500;
+  }
+  .t-section {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3.4rem);
+    line-height: 1.02;
+  }
+  .t-lede {
+    font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+    line-height: 1.6;
+    color: color-mix(in oklab, var(--color-cream) 82%, transparent);
+  }
+  .t-kicker {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.25rem;
+    color: var(--color-gold-soft);
+    letter-spacing: 0.01em;
+  }
+
+  /* Chapter numbering: the homepage really is a sequence */
+  .chapter-no {
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--color-gold);
+    font-size: 1.05rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .chapter-no::after {
+    content: '';
+    width: 3rem;
+    height: 1px;
+    background: currentColor;
+    opacity: 0.6;
+  }
+
+  /* Gold underline link */
+  .link-gold {
+    background-image: linear-gradient(var(--color-gold), var(--color-gold));
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition:
+      background-size 0.45s var(--ease-cinema),
+      color 0.2s;
+    padding-bottom: 2px;
+  }
+  .link-gold:hover,
+  .link-gold:focus-visible,
+  .link-gold[aria-current='page'] {
+    background-size: 100% 1px;
+  }
+
+  /* Arch window: the recurring signature shape */
+  .arch {
+    border-radius: var(--arch);
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .arch-outline {
+    position: relative;
+  }
+  .arch-outline::after {
+    content: '';
+    position: absolute;
+    inset: -0.6rem -0.6rem auto;
+    height: calc(100% + 0.6rem);
+    border: 1px solid color-mix(in oklab, var(--color-gold) 55%, transparent);
+    border-bottom: 0;
+    border-radius: var(--arch);
+    pointer-events: none;
+  }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 3rem;
+    padding: 0.8rem 1.6rem;
+    border-radius: 999px;
+    font-weight: 500;
+    font-size: 0.98rem;
+    letter-spacing: 0.01em;
+    transition:
+      background-color 0.3s,
+      color 0.3s,
+      border-color 0.3s,
+      box-shadow 0.3s;
+    will-change: transform;
+  }
+  .btn-gold {
+    background: var(--color-gold);
+    color: var(--color-charcoal);
+  }
+  .btn-gold:hover {
+    background: var(--color-gold-soft);
+    box-shadow: 0 10px 40px -12px color-mix(in oklab, var(--color-gold) 70%, transparent);
+  }
+  .btn-ghost {
+    border: 1px solid color-mix(in oklab, var(--color-cream) 40%, transparent);
+    color: var(--color-cream);
+  }
+  .btn-ghost:hover {
+    border-color: var(--color-gold);
+    color: var(--color-gold-soft);
+  }
+
+  .lotus-rule {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--color-gold);
+  }
+  .lotus-rule::before,
+  .lotus-rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, currentColor 40%, currentColor 60%, transparent);
+    opacity: 0.55;
+  }
+
+  /* Paper grain over dark sections — very subtle */
+  .grain::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.06;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer utilities {
+  /* Slow "camera" drift used on poster images until approved video arrives */
+  .drift {
+    animation: drift 22s var(--ease-drift) infinite alternate;
+    transform-origin: 60% 45%;
+  }
+  @keyframes drift {
+    from {
+      transform: scale(1.04) translate3d(0, 0, 0);
+    }
+    to {
+      transform: scale(1.14) translate3d(-1.5%, -1%, 0);
+    }
+  }
+
+  /* Dish-name ribbon */
+  .marquee-track {
+    animation: marquee var(--marquee-duration, 60s) linear infinite;
+  }
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+  @keyframes marquee {
+    to {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  .text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1px color-mix(in oklab, var(--color-gold) 75%, transparent);
+  }
+
+  .scroll-cue {
+    animation: cue 2.4s var(--ease-cinema) infinite;
+  }
+  @keyframes cue {
+    0% {
+      transform: translateY(-100%);
+    }
+    60%,
+    100% {
+      transform: translateY(220%);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .drift {
+    animation: none;
+    transform: scale(1.04);
+  }
+}
+
+@layer components {
+  .viewer-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 999px;
+    border: 1px solid color-mix(in oklab, var(--color-cream) 25%, transparent);
+    color: var(--color-cream);
+    transition:
+      border-color 0.2s,
+      color 0.2s;
+  }
+  .viewer-btn:hover {
+    border-color: var(--color-gold);
+    color: var(--color-gold-soft);
+  }
+}

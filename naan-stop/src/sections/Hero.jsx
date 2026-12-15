@@ -99,7 +99,8 @@ export default function Hero() {
           >
             Discover the rich flavors of authentic Indian cuisine, freshly prepared and served with passion.
           </p>
-          <div data-fade className="flex flex-wrap gap-3 lg:justify-center">
+          {/* Phones get the same actions from the sticky bar at the bottom (MobileActionBar). */}
+          <div data-fade className="hidden flex-wrap gap-3 md:flex lg:justify-center">
             <Button to="/menu">Explore Our Menu</Button>
             <Button to="/contact" variant="ghost" className="bg-charcoal/50 backdrop-blur-sm">
               Visit Us

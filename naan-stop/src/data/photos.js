@@ -195,20 +195,20 @@ const RAW = {
     'CC BY-SA 4.0',
   ),
   // "Every Naan Has a Story" steps (home page chapter 03)
-  'tandoor-wall': px(
-    'Breads baking on the hot clay wall of a tandoor above glowing charcoal',
-    'Traditional Tandoori Bread Baking in Clay Oven',
-    'Tahir Xəlfəquliyev',
-    'traditional-tandoori-bread-baking-in-clay-oven',
-    37223237,
+  'tandoor-puff': px(
+    'Dough puffing and blistering on the hot clay wall of a tandoor above flames and glowing charcoal',
+    'Traditional Tandoor Oven with Baking Bread',
+    'Pexels User',
+    'traditional-tandoor-oven-with-baking-bread',
+    33556462,
+    'Cropped, mirrored and resized',
   ),
-  'naan-fresh': px(
-    'Freshly baked naan with charred blisters, just out of the tandoor, on a white cloth',
-    'Freshly Baked Naan Bread on a Textile Surface',
-    'azra melek',
-    'freshly-baked-naan-bread-on-a-textile-surface',
-    41216231,
-    'Resized',
+  'bread-basket': px(
+    'A basket of fresh tandoor breads: naan, garlic naan and lachha paratha with charred spots',
+    'Assorted Indian Breads in a Wicker Basket',
+    'Kunal Lakhotia',
+    'assorted-indian-breads-in-a-wicker-basket',
+    28674556,
   ),
   'garlic-naan-plate': px(
     'Garlic naan topped with fresh coriander on a white plate',

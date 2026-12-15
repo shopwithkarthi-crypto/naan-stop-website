@@ -8,6 +8,7 @@ import Spices from '../sections/Spices';
 import Signature from '../sections/Signature';
 import MenuTeaser from '../sections/MenuTeaser';
 import Catering from '../sections/Catering';
+import Testimonials from '../sections/Testimonials';
 import TableAwaits from '../sections/TableAwaits';
 
 export default function Home() {
@@ -22,6 +23,7 @@ export default function Home() {
       <Signature />
       <MenuTeaser />
       <Catering />
+      <Testimonials />
       <TableAwaits />
     </>
   );

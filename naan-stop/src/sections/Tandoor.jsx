@@ -15,12 +15,12 @@ const STAGES = [
   {
     title: 'Into the fire',
     text: 'The dough is pressed onto the hot clay wall of the tandoor, above the glowing charcoal. In moments it puffs, blisters and chars at the edges.',
-    photo: 'tandoor-wall',
+    photo: 'tandoor-puff',
   },
   {
     title: 'Out on the hook',
     text: 'Pulled out on a long iron rod while it is still blistering hot, then brushed with melted butter.',
-    photo: 'naan-fresh',
+    photo: 'bread-basket',
   },
   {
     title: 'Garlic naan',

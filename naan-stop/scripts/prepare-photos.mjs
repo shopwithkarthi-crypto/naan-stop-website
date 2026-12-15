@@ -12,7 +12,7 @@
  * The manifest is merged, not rebuilt: photos whose source file is missing keep
  * their existing entry, so you can add or replace a single photo without
  * having every original on disk. Pass names to process only those:
- *   npm run photos -- tandoor-wall naan-fresh
+ *   npm run photos -- tandoor-puff bread-basket
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -48,10 +48,13 @@ export const CROPS = {
   'chicken-curry': [0, 0.1, 1, 0.8],
   'chicken-65': [0, 0, 1, 1],
   'dal-tadka': [0, 0, 1, 1],
-  'tandoor-wall': [0.04, 0.1, 0.96, 0.9],
-  'naan-fresh': [0, 0, 1, 1],
+  'tandoor-puff': [0, 0.06, 1, 0.6],
+  'bread-basket': [0, 0.04, 0.88, 0.92],
   'garlic-naan-plate': [0, 0, 1, 1],
 };
+
+/** Mirrored left-to-right, to put the subject on the side away from the text. */
+const MIRROR = new Set(['tandoor-puff']);
 
 /** Colour corrections for sources shot under coloured light: [R, G, B] channel gains. */
 const GRADE = {
@@ -83,6 +86,7 @@ for (const [name, [l, t, w, h]] of Object.entries(CROPS)) {
     height: Math.round(h * H),
   };
   let pipe = sharp(file).rotate().extract(box);
+  if (MIRROR.has(name)) pipe = pipe.flop();
   if (GRADE[name]) {
     const [r, g, b] = GRADE[name];
     pipe = pipe.recomb([

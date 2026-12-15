@@ -80,13 +80,13 @@ Under CC BY-SA, our modified versions (crops) are shared under the same licence.
 
 The three steps of **Every Naan Has a Story** (home page chapter 03) use photos from Pexels, chosen for
 their clean backgrounds. The Pexels License allows commercial use without attribution; they are credited on
-`/photo-credits` anyway. Originals are 5100–6000 px wide.
+`/photo-credits` anyway. Originals are 2964–6067 px wide.
 
-| Key                 | Source (Pexels)                                                                                                                                     | Author             | Licence        |
-| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ | -------------- |
-| `tandoor-wall`      | [Traditional Tandoori Bread Baking in Clay Oven](https://www.pexels.com/photo/traditional-tandoori-bread-baking-in-clay-oven-37223237/) (#37223237) | Tahir Xəlfəquliyev | Pexels License |
-| `naan-fresh`        | [Freshly Baked Naan Bread on a Textile Surface](https://www.pexels.com/photo/freshly-baked-naan-bread-on-a-textile-surface-41216231/) (#41216231)   | azra melek         | Pexels License |
-| `garlic-naan-plate` | [A Plate of a Cheese Garlic Naan](https://www.pexels.com/photo/a-plate-of-a-cheese-garlic-naan-10337726/) (#10337726)                               | Alberta Studios    | Pexels License |
+| Key                 | Source (Pexels)                                                                                                                                       | Author          | Licence        |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- | -------------- |
+| `tandoor-puff`      | [Traditional Tandoor Oven with Baking Bread](https://www.pexels.com/photo/traditional-tandoor-oven-with-baking-bread-33556462/) (#33556462), mirrored | Pexels User     | Pexels License |
+| `bread-basket`      | [Assorted Indian Breads in a Wicker Basket](https://www.pexels.com/photo/assorted-indian-breads-in-a-wicker-basket-28674556/) (#28674556)             | Kunal Lakhotia  | Pexels License |
+| `garlic-naan-plate` | [A Plate of a Cheese Garlic Naan](https://www.pexels.com/photo/a-plate-of-a-cheese-garlic-naan-10337726/) (#10337726)                                 | Alberta Studios | Pexels License |
 
 Original files are kept in `assets-src/photos/` (not committed). The registry with alt text and credits is
 `src/data/photos.js`.

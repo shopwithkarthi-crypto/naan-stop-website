@@ -62,6 +62,12 @@ export const RESTAURANT = {
   orderOnline: null,
   /** e.g. { provider: 'OpenTable', url: 'https://...' } */
   reservations: null,
+  /**
+   * Where guests can read and leave reviews, e.g. the Google Business Profile
+   * review link (Google Business Profile → "Ask for reviews" → copy link).
+   * Shown under the testimonials; null hides the link.
+   */
+  reviewsUrl: null,
 };
 
 const digits = (s) => (s ? s.replace(/[^\d+]/g, '') : '');

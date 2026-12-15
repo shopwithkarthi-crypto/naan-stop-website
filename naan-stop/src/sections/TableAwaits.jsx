@@ -8,8 +8,9 @@ import Button from '../components/common/Button';
 import Logo from '../components/common/Logo';
 import { SCENES } from '../config/media';
 import { RESTAURANT } from '../data/restaurant';
+import { visibleTestimonials } from '../data/testimonials';
 
-/** Chapter 08 — Your table awaits. The feast pulls back; branding sits on top as HTML. */
+/** Final chapter (09, or 08 while the testimonials chapter is hidden) — Your table awaits. The feast pulls back; branding sits on top as HTML. */
 export default function TableAwaits() {
   const root = useRef(null);
   const reduced = useReducedMotion();
@@ -67,7 +68,7 @@ export default function TableAwaits() {
           <Logo size="md" asLink={false} />
         </div>
         <p data-in className="chapter-no mt-10 justify-center">
-          08
+          {visibleTestimonials().items.length ? '09' : '08'}
         </p>
         <h2 id="finale-title" data-in className="t-hero mt-4">
           Come Hungry.

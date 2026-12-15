@@ -26,11 +26,12 @@ scripts/              prepare-assets.mjs (crops + WebP + PDF), compress-videos.m
 src/data/menu.js        ← THE MENU (single source of truth)
 src/data/restaurant.js  ← address, phone, WhatsApp, hours, social links (null = hidden)
 src/data/catering.js    ← catering & special orders wording (homepage chapter 07 + /catering)
+src/data/testimonials.js ← real guest reviews (homepage chapter 08; hidden until added)
 src/data/allergens.js   ← approved allergy notice wording
 src/data/gallery.js     ← gallery photos and categories
 src/config/media.js     ← cinematic scenes: video + poster per scene
 src/config/routes.js    ← pages, titles, meta descriptions (also drives the sitemap)
-src/sections/           homepage chapters 01–08
+src/sections/           homepage chapters 01–09
 src/pages/              Home, Our Story, Menu, Signature Dishes, Catering, Gallery, Allergy, Contact, 404
 src/components/         common/, layout/, cinematic/, menu/, gallery/
 docs/                   cinematic-shotlist.md, media-credits.md, menu-verification.md
@@ -63,9 +64,17 @@ filled in, these switch on automatically:
 | `orderOnline` `{ provider, url }`     | Order online                                                                   |
 | `reservations` `{ provider, url }`    | Reserve a table (also replaces "View menu" in the navbar)                      |
 | `whatsapp`                            | Floating WhatsApp button, drawer, contact page, footer, catering CTAs          |
+| `reviewsUrl`                          | "Read more reviews or leave your own" link under the testimonials              |
 | `hours`, `address`, `email`, `social` | Contact page, footer and Restaurant JSON-LD                                    |
 
 In development, the contact page lists which fields are still missing. The list never appears in production.
+
+## Adding guest reviews
+
+Paste real reviews into `TESTIMONIALS` in `src/data/testimonials.js` (quote exactly as written, the name the
+guest posted under, where it was posted, and optionally the star rating and dish). The home page shows up to
+six. While the list is empty the section is hidden on the live site; `npm run dev` shows labelled sample cards
+so the layout can be checked. Don't add invented or reworded reviews.
 
 ## Media replacement
 

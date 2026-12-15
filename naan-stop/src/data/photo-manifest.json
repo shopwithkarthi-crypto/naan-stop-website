@@ -124,15 +124,15 @@
     "ratio": 1.5,
     "color": "#e8e8e8"
   },
-  "tandoor-wall": {
+  "tandoor-puff": {
     "w": [640, 1280, 1920, 2560],
-    "ratio": 1.6,
-    "color": "#f88818"
+    "ratio": 1.2501,
+    "color": "#782808"
   },
-  "naan-fresh": {
+  "bread-basket": {
     "w": [640, 1280, 1920, 2560],
-    "ratio": 1.5,
-    "color": "#c8c8c8"
+    "ratio": 1.4348,
+    "color": "#c8b8c8"
   },
   "garlic-naan-plate": {
     "w": [640, 1280, 1920, 2560],
